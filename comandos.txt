@@ -1,0 +1,7 @@
+git init 
+git config --global user.name "arthurmendesdequeiroz"
+git config --global user.email "arthurmendesdequeiroz6@gmail.com"
+git branch -M main
+git remote add origin https://github.com/arthurmendesdequeiroz/terceiro-bimestre.git
+git pull origin main
+
